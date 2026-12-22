@@ -9,5 +9,5 @@ def hello_world():
 
 
 @app.route('/health')
-def hea lth():
-    return 'Server is up and r unning'
+def health():
+    return 'Server is up and running'
