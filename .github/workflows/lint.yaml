@@ -10,6 +10,11 @@ jobs:
         steps:
         - name: Checkout code
           uses: actions/checkout@v7
+          # this step will set up the Python environment in the workflow
+        - name: Set up Python
+          uses: actions/setup-python@v7
+          with:
+            python-version: '3.13' 
         # this step will install the linter tool (ruff) in the workflow environment
         - name: install linter
           run: |
@@ -18,5 +23,6 @@ jobs:
         - name: run linter
           run: |
               ruff check .
+        
 
   
