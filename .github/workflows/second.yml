@@ -12,7 +12,7 @@ jobs:
 
     build:
         runs-on: ubuntu-latest
-        need: code
+        needs: code
         steps: 
         - name: build docker images
           run: |
