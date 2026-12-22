@@ -28,7 +28,7 @@ jobs:
 
     deploy:
         runs-on: ubuntu-latest
-        needs: [build,test]
+        needs: [build, test]
         steps:
         - name: Deploy the application
           run: |
